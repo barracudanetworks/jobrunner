@@ -28,7 +28,7 @@ abstract class Job implements JobInterface
 	/**
 	 * @param LoggerInterface $logger PSR-3 logger object.
 	 */
-	public function __construct(LoggerInterface $logger = null)
+	public function __construct(?LoggerInterface $logger = null)
 	{
 		// set up a default logger if one was not passed
 		if ($logger === null)
