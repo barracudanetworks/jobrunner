@@ -25,7 +25,7 @@ abstract class ForkingJob extends Job implements ForkingJobInterface
 	 *
 	 * @param LoggerInterface $logger PSR-3 logger object.
 	 */
-	public function __construct(LoggerInterface $logger = null)
+	public function __construct(?LoggerInterface $logger = null)
 	{
 		parent::__construct($logger);
 
